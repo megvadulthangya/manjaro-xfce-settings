@@ -17,4 +17,9 @@
       <property name="libinput_Tapping_Enabled" type="int" value="1"/>
     </property>
   </property>
+  <property name="ETPS2_Elantech_Touchpad" type="empty">
+    <property name="Properties" type="empty">
+      <property name="libinput_Tapping_Enabled" type="int" value="1"/>
+    </property>
+  </property>
 </channel>
