@@ -14,4 +14,8 @@ command-logout=xfce4-session-logout
 show-command-logout=true
 command-menueditor=menulibre
 show-command-menueditor=true
-
+item-icon-size=1
+category-icon-size=2
+position-search-alternate=false
+position-commands-alternate=false
+position-categories-alternate=false
