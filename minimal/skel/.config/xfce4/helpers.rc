@@ -1,3 +1,4 @@
-FileManager=Thunar
-WebBrowser=midori
-MailReader=sylpheed
+WebBrowser=brave-browser
+FileManager=thunar
+TerminalEmulator=custom-TerminalEmulator
+
